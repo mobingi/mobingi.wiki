@@ -25,5 +25,3 @@ $ git pull
 $ git tag v1.0.0
 $ git push --tags
 ```
-
-This will start the CI builds. If all builds are successful, binaries for Windows, OSX and Linux will be uploaded to the [tagged release](https://github.com/mobingi/mobingi/releases), using the tag name as the release title. Appveyor sets the release description (it completes ahead of Travis) as draft. Travis will only upload the remaining artifacts to the same release created by Appveyor, setting it as an actual release. The last part of the process is to edit the release notes (maybe add the list of bug fixes), although this is optional.
