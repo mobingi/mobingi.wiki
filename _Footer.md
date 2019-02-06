@@ -1,0 +1,1 @@
+Copyright © [Mobingi](https://mobingi.com/) Corporation, 2015-2019. All Rights Reserved.
